@@ -11,7 +11,7 @@ spec:
     branch: main
   secretRef:
     name: flux-system
-  url: ssh://git@github.com/Abhijeet83560/New-flux-gitops-lab
+  url: https://github.com/Abhijeet83560/New-flux-gitops-lab.git
 ---
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
